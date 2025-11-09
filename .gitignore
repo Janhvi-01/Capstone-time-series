@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# envs
+venv/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints
+
+# Data & models
+data/
+models/
+
+# System
+.DS_Store
